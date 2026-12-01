@@ -4,3 +4,5 @@ tokens/
 .env
 venv/
 __pycache__/
+*.mov
+*.mp4
